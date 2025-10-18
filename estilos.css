@@ -1,0 +1,127 @@
+@charset "UTF-8";
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    background-color: rgba(127, 255, 212, 0.623);
+    padding: 2vh;
+    text-align: center;
+    text-wrap: nowrap;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.137);
+}
+
+h1{
+    margin: 5vh;
+    font-size: xx-large;
+}
+
+h1 > a{
+    text-decoration: none;
+    color: white;
+    text-shadow: 1px 1px 1px black;
+}
+
+ul{
+    list-style-type: none;
+    background-color: rgba(0, 255, 255, 0.459);
+    line-height: 4vh;
+}
+
+ul > li > a{
+    text-decoration: none;
+    background-color: white;
+    padding: 1vw;
+}
+
+main{
+    margin: 3vh;
+    padding: 2vh;
+    background-color: aliceblue;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.103);
+    border-radius: 2vw;
+    transition: 0.3s;
+
+}
+
+p{
+    text-indent: 30px;
+    line-height: 2.8vh;
+    word-wrap: break-word;
+    
+}
+
+h2{
+    margin-bottom: 2vh;
+    color: rgb(87, 87, 161);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: xx-large;
+    font-weight: lighter;
+    background-image: linear-gradient(to left, rgba(13, 224, 206, 0.027), rgba(29, 221, 180, 0.452));
+}
+
+h3, h4{
+    margin-top: 2vh;
+    margin-bottom: 2vh;
+    margin-bottom: 2vh;
+    color: rgb(87, 87, 161);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: xx-large;
+    font-weight: lighter;
+    background-image: linear-gradient(to left, rgba(13, 224, 206, 0.027), rgba(29, 221, 180, 0.452));
+}
+
+nav{
+    display: none;
+}
+
+
+@media screen and (min-width: 768px) {
+    
+
+    
+    ul{
+        display: none;
+    }
+    nav{
+        display: block;
+    }
+    nav > a{
+        margin: 2vw;
+        text-decoration: none;
+        color: azure;
+        text-shadow: 1px 1px 1px black;
+        font-size: large;
+        font-weight: 700;
+    }
+
+    main{
+        margin-left: 10%;
+        margin-right: 10%;
+        padding: 3vh;
+    }
+
+    
+}
+
+@media screen and (min-width: 992px) {
+    main{
+        margin-left: 15%;
+        margin-right: 15%;
+        padding: 5vh;
+    }
+    
+}
+
+@media screen and (min-width: 1200px) {
+    main{
+        margin-left: 25%;
+        margin-right: 25%;
+        padding: 5vh;
+    }
+    
+}
